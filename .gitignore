@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output / log program
+log_orang.csv
+log_lantai.csv
+
+# Node (kalau folder build ikut tercopy)
+node_modules/
+package.json
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
