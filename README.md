@@ -2,6 +2,7 @@
 
 Prototipe Computer Vision berbasis OpenCV untuk pengawasan kebersihan
 toilet/MCK di fasilitas publik (pasar/terminal desa).
+**Slide presentasi:** [Klik di sini](https://canva.link/zactwq267hna6al)
 
 ## Modul
 | File | Fungsi |
@@ -31,3 +32,4 @@ python deteksi_lantai.py # langsung Fungsi 2
 ```
 Tombol: `SPASI`=ganti kamera, `R`=reset/patokan, `C`=toggle CLAHE,
 `A`=auto-kalibrasi (Fungsi 2), `Q`=keluar.
+
